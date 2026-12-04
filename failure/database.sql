@@ -1,3 +1,4 @@
+
 create table if not exists pc_data(
 	
 	pc_id uuid DEFAULT gen_random_uuid() PRIMARY KEY,
